@@ -1,5 +1,5 @@
 #!/usr/bin/env -S dotnet run --file 
-#:package AngleSharp@1.10.3
+#:package AngleSharp@1.11.0
 #:package Lestaly.General@0.148.0
 using System.Security.Cryptography.X509Certificates;
 using AngleSharp;

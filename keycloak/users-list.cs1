@@ -1,5 +1,5 @@
 #!/usr/bin/env -S dotnet run --file
-#:package Schick.Keycloak.RestApiClient@26.7.4
+#:package Schick.Keycloak.RestApiClient@26.8.2
 #:package Kokuban@0.2.0
 #:package Lestaly.General@0.148.0
 #:property PublishAot=false

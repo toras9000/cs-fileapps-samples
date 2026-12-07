@@ -1,6 +1,6 @@
 #!/usr/bin/env -S dotnet run --file 
 #:package Lestaly.General@0.148.0
-#:package ModelContextProtocol.Core@2.4.0
+#:package ModelContextProtocol.Core@2.4.1
 using Lestaly;
 using ModelContextProtocol.Client;
 

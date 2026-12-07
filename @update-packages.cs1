@@ -16,7 +16,7 @@ using R3;
 var settings = new
 {
     // Search directory for script files
-    TargetDir = ThisSource.RelativeDirectory("./"),
+    TargetDir = ThisSource.RelativeDirectory("."),
 
     // Target file extensions
     TargetExtensions = new[]
@@ -27,10 +27,19 @@ var settings = new
     },
 
     // Exclude directories
-    ExcludeDirs = new Func<DirectoryInfo, bool>(dir => dir.Name.EqualsAnyIgnoreCase(["obj", "bin"])),
+    ExcludeDirs = new Func<DirectoryInfo, bool>(dir => dir.Name.EqualsAnyIgnoreCase([
+        "obj",
+        "bin",
+        "OpenSource",
+    ])),
 
     // Exclude files
-    ExcludeFiles = new Func<FileInfo, bool>(file => file.Name.EndsWithAnyIgnoreCase(["g.cs"])),
+    ExcludeFiles = new Func<FileInfo, bool>(file => file.Name.EndsWithAnyIgnoreCase(
+    [
+        ".g.cs",
+        ".designer.cs",
+        ".xaml.cs",
+    ])),
 
     // Version of the package to pin
     FixedVersions = new PackageIdentity[]
