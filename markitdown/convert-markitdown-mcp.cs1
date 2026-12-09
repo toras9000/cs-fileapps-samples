@@ -1,7 +1,7 @@
 #!/usr/bin/env -S dotnet run --file 
-#:package Microsoft.Extensions.DataIngestion.MarkItDown@11.0.1-preview.1.26570.2
+#:package Microsoft.Extensions.DataIngestion.MarkItDown@11.1.0-preview.1.26607.12
 #:package Kokuban@0.2.0
-#:package Lestaly.General@0.148.0
+#:package Lestaly.General@0.150.0
 #:property PublishAot=false
 using Kokuban;
 using Lestaly;
