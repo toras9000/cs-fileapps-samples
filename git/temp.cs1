@@ -1,0 +1,18 @@
+#!/usr/bin/env -S dotnet run --file 
+#:package Spectre.Console@0.57.2
+#:package Lestaly.General@0.151.0
+#:property PublishAot=false
+using Lestaly;
+using Lestaly.Cx;
+using Spectre.Console;
+
+return await Paved.ProceedAsync(async () =>
+{
+    using var signal = new SignalCancellationPeriod();
+
+    AnsiConsole.WriteLine("一時ディレクトリを準備");
+    using var tempDir = new TempDir(@"d:\temp");
+
+    AnsiConsole.WriteLine("リポジトリを取得");
+    await "git".args("-C", tempDir.Info, "clone", "https://github.com/toras9000/BookStackApiClient.git").silent().result().success();
+});

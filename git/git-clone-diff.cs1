@@ -1,6 +1,6 @@
 #!/usr/bin/env -S dotnet run --file 
 #:package Spectre.Console@0.57.2
-#:package Lestaly.General@0.150.0
+#:package Lestaly.General@0.151.0
 #:property PublishAot=false
 using Lestaly;
 using Lestaly.Cx;
